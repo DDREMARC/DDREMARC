@@ -1,13 +1,15 @@
 <p align="center">
-  <img src="https://i.pinimg.com/originals/1d/9e/5c/1d9e5cd81e7c440f2533b1ef062370e3.gif" width="900%" alt="Zukuna" />
+  <img src="https://i.pinimg.com/originals/1d/9e/5c/1d9e5cd81e7c440f2533b1ef062370e3.gif" width="100%" alt="Sukuna" />
 </p>
 
+```
 ██████╗ ██████╗ ███████╗███╗   ███╗ █████╗ ██████╗  ██████╗
 ██╔══██╗██╔══██╗██╔════╝████╗ ████║██╔══██╗██╔══██╗██╔════╝
 ██║  ██║██████╔╝█████╗  ██╔████╔██║███████║██████╔╝██║     
 ██║  ██║██╔══██╗██╔══╝  ██║╚██╔╝██║██╔══██║██╔══██╗██║     
 ██████╔╝██║  ██║███████╗██║ ╚═╝ ██║██║  ██║██║  ██║╚██████╗
 ╚═════╝ ╚═╝  ╚═╝╚══════╝╚═╝     ╚═╝╚═╝  ╚═╝╚═╝  ╚═╝ ╚═════╝
+```
 
 <p align="center">
   <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=22&pause=1000&color=E6845D&center=true&vCenter=true&width=520&lines=Estudiante+en+Tecsup;Java+%7C+Python+%7C+Rust;Tengo+ideas+grandes+y+las+hago+c%C3%B3digo;%C2%BFTienes+una+idea%3F+Sube+a+bordo" alt="Presentación animada" />
