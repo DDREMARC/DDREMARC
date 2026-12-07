@@ -28,10 +28,10 @@ tripulación: abierta a colaborar :3
 
 | Proyecto | Qué hace | Hecho con |
 |---|---|---|
-| ⚔️ [tcode-rs](https://github.com/DDREMARC/tcode-rs) | Editor de código en la terminal | Rust |
-| 💎 [Zafiro](https://github.com/DDREMARC/Zafiro) | Asistente para reuniones, recordatorios y correos | Kotlin |
-| ⚓ [POO-FINAL](https://github.com/DDREMARC/POO-FINAL) | Proyecto final de POO | Java |
-| 🧭 [Base de datos](https://github.com/DDREMARC/base-de-datos-final-semana16) | Proyecto final de Base de Datos | HTML |
+|  [tcode-rs](https://github.com/DDREMARC/tcode-rs) | Editor de código en la terminal | Rust |
+|  [Zafiro](https://github.com/DDREMARC/Zafiro) | Asistente para reuniones, recordatorios y correos | Kotlin |
+|  [POO-FINAL](https://github.com/DDREMARC/POO-FINAL) | Proyecto final de POO | Java |
+|  [Base de datos](https://github.com/DDREMARC/base-de-datos-final-semana16) | Proyecto final de Base de Datos | HTML |
 
 ## 🛠️ Arsenal
 
