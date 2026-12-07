@@ -39,6 +39,12 @@ tripulación: abierta a colaborar :3
   <img src="https://skillicons.dev/icons?i=java,python,rust,js,kotlin,php,nodejs,html,linux,git&perline=5" alt="Tecnologías" />
 </p>
 
+## 📊 Mapa del viaje
+
+<p align="center">
+  <img src="/DDREMARC/DDREMARC/raw/main/github-metrics.svg" alt="Métricas de GitHub" />
+</p>
+
 ## 🤖 Nakama de código
 
 Este perfil y algunos de mis proyectos los construyo con ayuda de **[Claude](https://claude.com)**, la IA de Anthropic. Las ideas son mías; Claude rema conmigo. 🚣
