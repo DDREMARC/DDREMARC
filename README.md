@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="https://media.giphy.com/media/3vIsKbCJgSRojGuUAY/giphy.gif" width="100%" alt="Going Merry navegando" />
+  <img src="https://i.pinimg.com/originals/1d/9e/5c/1d9e5cd81e7c440f2533b1ef062370e3.gif" width="100%" alt="Going Merry navegando" />
 </p>
 
 <h1 align="center">🏴‍☠️ DREMARC 👒</h1>
