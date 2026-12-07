@@ -1,16 +1,20 @@
-## Hi there 👋
+<h1 align="center">Hola, soy DREMARC 👋</h1>
+<p align="center">Estudiante en Tecsup. Tengo ideas grandes y las hago código.</p>
 
-<!--
-**DDREMARC/DDREMARC** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+## 🚀 Proyectos
+- **[tcode-rs](https://github.com/DDREMARC/tcode-rs)**: editor de código en la terminal, hecho en Rust
+- **[Zafiro](https://github.com/DDREMARC/Zafiro)**: asistente para reuniones, recordatorios y correos (Kotlin)
+- **[POO-FINAL](https://github.com/DDREMARC/POO-FINAL)**: proyecto final de POO en Java
 
-Here are some ideas to get you started:
+## 🛠️ Tecnologías
+<p>
+  <img src="https://skillicons.dev/icons?i=java,python,rust,js,kotlin,php,nodejs,html,linux,git" />
+</p>
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## 📊 Estadísticas
+<p align="center">
+  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=DDREMARC&layout=compact&theme=tokyonight" />
+</p>
+
+## 🤝 ¿Tienes una idea?
+Cuéntame y la hacemos juntos :3
