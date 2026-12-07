@@ -1,20 +1,41 @@
-<h1 align="center">Hola, soy DREMARC 👋</h1>
-<p align="center">Estudiante en Tecsup. Tengo ideas grandes y las hago código.</p>
-
-## 🚀 Proyectos
-- **[tcode-rs](https://github.com/DDREMARC/tcode-rs)**: editor de código en la terminal, hecho en Rust
-- **[Zafiro](https://github.com/DDREMARC/Zafiro)**: asistente para reuniones, recordatorios y correos (Kotlin)
-- **[POO-FINAL](https://github.com/DDREMARC/POO-FINAL)**: proyecto final de POO en Java
-
-## 🛠️ Tecnologías
-<p>
-  <img src="https://skillicons.dev/icons?i=java,python,rust,js,kotlin,php,nodejs,html,linux,git" />
-</p>
-
-## 📊 Estadísticas
 <p align="center">
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=DDREMARC&layout=compact&theme=tokyonight" />
+  <img src="https://media.giphy.com/media/3vIsKbCJgSRojGuUAY/giphy.gif" width="100%" alt="Going Merry navegando" />
 </p>
 
-## 🤝 ¿Tienes una idea?
-Cuéntame y la hacemos juntos :3
+<h1 align="center">🏴‍☠️ DREMARC 👒</h1>
+
+<p align="center">
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=22&pause=1000&color=E6845D&center=true&vCenter=true&width=520&lines=Estudiante+en+Tecsup;Java+%7C+Python+%7C+Rust;Tengo+ideas+grandes+y+las+hago+c%C3%B3digo;%C2%BFTienes+una+idea%3F+Sube+a+bordo" alt="Presentación animada" />
+</p>
+
+## 📜 Bitácora del capitán
+
+```yaml
+nombre: DREMARC
+estudios: Tecsup
+sueño: convertir mis ideas en proyectos reales
+tripulación: abierta a colaborar :3
+```
+
+## 🗺️ Tesoros (proyectos)
+
+| Proyecto | Qué hace | Hecho con |
+|---|---|---|
+| ⚔️ [tcode-rs](https://github.com/DDREMARC/tcode-rs) | Editor de código en la terminal | Rust |
+| 💎 [Zafiro](https://github.com/DDREMARC/Zafiro) | Asistente para reuniones, recordatorios y correos | Kotlin |
+| ⚓ [POO-FINAL](https://github.com/DDREMARC/POO-FINAL) | Proyecto final de POO | Java |
+| 🧭 [Base de datos](https://github.com/DDREMARC/base-de-datos-final-semana16) | Proyecto final de Base de Datos | HTML |
+
+## 🛠️ Arsenal
+
+<p align="center">
+  <img src="https://skillicons.dev/icons?i=java,python,rust,js,kotlin,php,nodejs,html,linux,git&perline=5" alt="Tecnologías" />
+</p>
+
+## 🤖 Nakama de código
+
+Este perfil y algunos de mis proyectos los construyo con ayuda de **[Claude](https://claude.com)**, la IA de Anthropic. Las ideas son mías; Claude rema conmigo. 🚣
+
+<p align="center">
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:1E90FF,100:E6845D&height=120&section=footer" width="100%" alt="" />
+</p>
