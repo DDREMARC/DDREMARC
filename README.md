@@ -42,7 +42,7 @@ tripulación: abierta a colaborar :3
 ## 📊 Mapa del viaje
 
 <p align="center">
-  <img src="/DDREMARC/DDREMARC/raw/main/github-metrics.svg" alt="Métricas de GitHub" />
+  <img src="https://raw.githubusercontent.com/DDREMARC/DDREMARC/main/github-metrics.svg" width="480" alt="Métricas de GitHub" />
 </p>
 
 ## 🤖 Nakama de código
