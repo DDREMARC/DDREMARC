@@ -56,6 +56,7 @@ Este perfil y algunos de mis proyectos los construyo con ayuda de **[Claude](htt
 ## Support my work / Apoya mi trabajo
 
 If something I made helped you, you can support me with a donation.
+
 Si algo de lo que hago te sirvió, puedes apoyarme con una donación.
 
 - **PayPal:** [DREAM FOX](https://paypal.me/DDFF2099)
@@ -63,4 +64,5 @@ Si algo de lo que hago te sirvió, puedes apoyarme con una donación.
 - **Ethereum (ETH), ERC20 network / red ERC20:** `0xE70E5ff6D1812ed7ec270675d882425C5E42D5E9`
 
 ⚠️ Only send through the network listed. Any other network will result in lost funds.
+
 ⚠️ Envía solo por la red indicada. Si usas otra, los fondos se pierden.
