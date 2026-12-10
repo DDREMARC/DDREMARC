@@ -60,7 +60,7 @@ If something I made helped you, you can support me with a donation.
 Si algo de lo que hago te sirvió, puedes apoyarme con una donación.
 
 - **PayPal:** [ddremarc](https://paypal.me/ddremarc)
-**Bitcoin (BTC), BTC network / red BTC:** `bc1qunn2wug338z49y8d6ja97q0t4jgte7xay8sme7`
+- <img src="https://cdn.simpleicons.org/bitcoin/F7931A" width="16" height="16" alt="Bitcoin" /> **Bitcoin (BTC), BTC network / red BTC:** `bc1qunn2wug338z49y8d6ja97q0t4jgte7xay8sme7`
 - <img src="https://cdn.simpleicons.org/ethereum/627EEA" width="16" height="16" alt="Ethereum" /> **Ethereum (ETH), ERC20 network / red ERC20:** `0xE70E5ff6D1812ed7ec270675d882425C5E42D5E9`
 ⚠️ Only send through the network listed. Any other network will result in lost funds.
 
