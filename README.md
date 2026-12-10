@@ -58,7 +58,7 @@ Este perfil y algunos de mis proyectos los construyo con ayuda de **[Claude](htt
 If something I made helped you, you can support me with a donation.
 Si algo de lo que hago te sirvió, puedes apoyarme con una donación.
 
-- **PayPal:** [DREAM FOX](https://paypal.me/DREAMFOX)
+- **PayPal:** [DREAM FOX](https://paypal.me/DREAM_FOX)
 - **Bitcoin (BTC), BTC network / red BTC:** `bc1qunn2wug338z49y8d6ja97q0t4jgte7xay8sme7`
 - **Ethereum (ETH), ERC20 network / red ERC20:** `0xE70E5ff6D1812ed7ec270675d882425C5E42D5E9`
 
