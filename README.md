@@ -59,7 +59,7 @@ If something I made helped you, you can support me with a donation.
 
 Si algo de lo que hago te sirvió, puedes apoyarme con una donación.
 
-- <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRdQGt2jQBHVjJa5hi6PkvPcQDw_32-yZi9B5OmQKBY16Hbjt0r2YlcjItI&s=10" width="16" height="16" alt="Bitcoin" />**PayPal:** [ddremarc (https://paypal.me/ddremarc)
+- <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRdQGt2jQBHVjJa5hi6PkvPcQDw_32-yZi9B5OmQKBY16Hbjt0r2YlcjItI&s=10" width="16" height="16" alt="Bitcoin" />**PayPal:** [ddremarc (https://paypal.me/ddremarc)]
 - <img src="https://cdn.simpleicons.org/bitcoin/F7931A" width="16" height="16" alt="Bitcoin" /> **Bitcoin (BTC), BTC network / red BTC:** `bc1qunn2wug338z49y8d6ja97q0t4jgte7xay8sme7`
 - <img src="https://cdn.simpleicons.org/ethereum/627EEA" width="16" height="16" alt="Ethereum" /> **Ethereum (ETH), ERC20 network / red ERC20:** `0xE70E5ff6D1812ed7ec270675d882425C5E42D5E9`
 /n⚠️ Only send through the network listed. Any other network will result in lost funds.
